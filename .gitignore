@@ -1,0 +1,44 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime logs and temporary files
+logs/*.jsonl
+logs/*.log
+!logs/sample_agent_logs.jsonl
+!logs/.gitkeep
+logs.json
+
+# Runtime forecast outputs
+# Keep only the two checked example outputs from the experiment.
+data/output/*
+!data/output/.gitkeep
+!data/output/20260417_Daft_punk_results.csv
+!data/output/20260501_Daft_punk_results.csv
+
+# Uploaded files created by the web app
+data/input/react_uploaded_forecast.csv
+data/input/current_uploaded_forecast.csv
+
+# React / Vite
+frontend/frontend/node_modules/
+frontend/frontend/dist/
+frontend/frontend/.env
+frontend/frontend/.env.local
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebooks checkpoints
+.ipynb_checkpoints/

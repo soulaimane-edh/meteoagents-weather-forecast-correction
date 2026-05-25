@@ -1,0 +1,15 @@
+*.md text
+*.py text
+*.js text
+*.jsx text
+*.css text
+*.json text
+*.toml text
+*.yml text
+*.yaml text
+# Large project data/model artifacts. Use Git LFS when pushing to GitHub.
+models/*.pth filter=lfs diff=lfs merge=lfs -text
+models/*.pkl filter=lfs diff=lfs merge=lfs -text
+data/training/*.csv filter=lfs diff=lfs merge=lfs -text
+data/input/*.csv filter=lfs diff=lfs merge=lfs -text
+data/output/*.csv filter=lfs diff=lfs merge=lfs -text

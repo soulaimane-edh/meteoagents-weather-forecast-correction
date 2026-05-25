@@ -1,0 +1,3 @@
+{"timestamp":"2026-05-01T00:00:00","agent":"DataQualityAgent","action":"validate_forecast","status":"success","details":{"rows_cleaned":1400}}
+{"timestamp":"2026-05-01T00:00:02","agent":"ForecastCorrectionAgent","action":"run_pytorch_inference","status":"success","details":{"rows_predicted":1400}}
+{"timestamp":"2026-05-01T00:00:04","agent":"QuantileReportAgent","action":"generate_quantiles","status":"success","details":{"quantile_rows":28}}
