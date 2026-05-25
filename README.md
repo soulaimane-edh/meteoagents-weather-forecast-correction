@@ -160,15 +160,3 @@ data/output/20260501_Daft_punk_results.csv
 data/training/NWP_input.csv
 data/training/Vlinder_Koninklijk_Paleis_all_normalized.csv
 ```
-
-`NWP_input.csv` is larger than 100 MB, so Git LFS is recommended when pushing to GitHub. The repository already contains `.gitattributes` rules for model artifacts and training CSV files. More details are in `docs/DATA_FILES.md`.
-
-## Notes for GitHub submission
-
-Do not commit `.env`, `.venv`, `node_modules`, runtime logs, or temporary uploaded files. The `.gitignore` file already excludes them.
-
-A short GitHub guide is available in:
-
-```text
-docs/GITHUB_SUBMISSION_GUIDE.md
-```
